@@ -24,6 +24,9 @@ This machine learning project predicts student academic performance using Multip
 - Duplicate records removed: 127
 - Cleaned records: 9,873
 - Missing values: None
+- - Dataset Source: Kaggle
+- Dataset Author: Nikhil Narayan
+- [Download Dataset](https://www.kaggle.com/datasets/nikhil7280/student-performance-multiple-linear-regression)
 
 ## Input Features
 - Hours Studied
