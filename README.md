@@ -94,12 +94,18 @@ Predicted Performance Index: 77.84
 
 ## Future Improvements
 - Compare multiple machine learning algorithms.
-- Develop a Streamlit web application.
+  
 - Validate the model using real-world student data.
-- Deploy the prediction system online.
+  
 
 ## Conclusion
 The Multiple Linear Regression model demonstrated strong predictive performance on the test dataset. Further real-world validation is required before practical deployment.
+## Live Application
 
+[Launch Student Performance Prediction App](https://student-performance-indicator-subodh.streamlit.app)
+
+## Dashboard Screenshot
+
+![Streamlit Dashboard](dashboard.png)
 ## Author
 Subodh-45
